@@ -1,0 +1,54 @@
+# Raw sequencing data
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+
+# Alignment files
+*.bam
+*.bai
+*.sam
+*.cram
+*.crai
+
+# Variant files
+*.vcf
+*.vcf.gz
+*.bcf
+*.tbi
+*.csi
+
+# Reference genomes
+*.fa
+*.fasta
+*.fna
+*.fa.gz
+*.fasta.gz
+*.fai
+
+# Pipeline outputs
+filtering_pipeline/
+vcf/
+vcfs/
+summaries/
+validation/
+tmp/
+logs/
+results/
+data/
+
+# Logs
+*.log
+nohup.out
+
+# Machine-specific configuration
+config.local.sh
+.env
+
+# macOS
+.DS_Store
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
